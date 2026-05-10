@@ -1,0 +1,142 @@
+{
+  "total_samples": 0,
+  "total_found": 0,
+  "total_missed": 0,
+  "detection_rate": 0.0,
+  "shape_X": [
+    0
+  ],
+  "augmentation": true,
+  "per_letter": {
+    "A": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "B": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "C": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "D": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "E": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "F": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "G": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "H": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "I": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "J": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "K": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "L": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "M": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "N": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "O": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "P": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "Q": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "R": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "S": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "T": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "U": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "V": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "W": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "X": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "Y": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    },
+    "Z": {
+      "found": 0,
+      "missed": 0,
+      "total": 0
+    }
+  }
+}

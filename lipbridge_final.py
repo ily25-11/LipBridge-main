@@ -471,7 +471,7 @@ anim_timer      = time.time()
 ANIM_SPEED      = 0.5
 
 print("\n✅ LipBridge + Transformer ASL prêt !")
-print("ESPACE → Parler | Q → Quitter")
+print("R → Parler | Q → Quitter")
 if transformer_loaded:
     print("🧠 Mode : Transformer ASL activé")
 else:
@@ -595,19 +595,19 @@ while True:
 
     # Texte reconnu
     cv2.rectangle(canvas, (0,480), (588,520), (8,8,30), -1)
-    txt = recognized_text[:55] if recognized_text else "Appuyez ESPACE pour parler..."
+    txt = recognized_text[:55] if recognized_text else "Appuyez R pour parler..."
     cv2.putText(canvas, txt, (10,508),
                 cv2.FONT_HERSHEY_SIMPLEX, 0.6, (200,200,200), 1)
 
     # Instructions
     cv2.rectangle(canvas, (588,480), (960,520), (8,8,30), -1)
-    cv2.putText(canvas, "SPACE=Speak  Q=Quit", (608,508),
+    cv2.putText(canvas, "R=Speak  Q=Quit", (608,508),
                 cv2.FONT_HERSHEY_SIMPLEX, 0.6, (100,100,150), 1)
 
     cv2.imshow("LipBridge", canvas)
 
     key = cv2.waitKey(1) & 0xFF
-    if key == ord(' ') and not recording:
+    if key == ord('r') and not recording:
         asl_sequence = []
         anim_index   = 0
         if speech_thread is None or not speech_thread.is_alive():
